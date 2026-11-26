@@ -1,0 +1,503 @@
+{
+ "department": {
+  "name": "Computer Science & Engineering",
+  "code": "CSE"
+ },
+ "settings": {
+  "days_per_week": 5,
+  "periods_per_day": 6,
+  "break_after": 3,
+  "department_name": "DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING",
+  "title": "TIME TABLE FOR IV BTECH I SEMESTER",
+  "session_note": "Academic Session starts from 29-06-2026",
+  "saturday_note": "Value added courses/Guest Lectures/Club Activities/internships/CSProjects",
+  "lunch_time": "11.10AM-12.00PM",
+  "period_times": [
+   "8.40AM-9.30AM",
+   "9.30AM-10.20AM",
+   "10.20AM-11.10AM",
+   "12.00PM-12.50PM",
+   "12.50PM-1.40PM",
+   "1.40PM-2.30PM"
+  ]
+ },
+ "rooms": [
+  {
+   "name": "201",
+   "capacity": 60,
+   "room_type": "theory"
+  },
+  {
+   "name": "202",
+   "capacity": 60,
+   "room_type": "theory"
+  },
+  {
+   "name": "203",
+   "capacity": 60,
+   "room_type": "theory"
+  },
+  {
+   "name": "214",
+   "capacity": 65,
+   "room_type": "theory"
+  }
+ ],
+ "faculty": [
+  {
+   "name": "Mrs.V.Gowtami Annapurna",
+   "max_hours": 16
+  },
+  {
+   "name": "Dr.G.SankaraRao",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.K.Suneetha",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.V S Swathi Priya",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.R.Archana",
+   "max_hours": 16
+  },
+  {
+   "name": "Dr.N.Sharmili",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.D.Sarvani",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.D.Indu",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.Y.Sowmya",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.K V S Mounica",
+   "max_hours": 16
+  },
+  {
+   "name": "Dr. B L V VinayKumar",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.P.Abhilasha",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.Y A V lakshmi Prasanna",
+   "max_hours": 16
+  },
+  {
+   "name": "Dr.L.Ganesh",
+   "max_hours": 16
+  },
+  {
+   "name": "Mr.A.SrinivasaRao",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.K.Lakshmi",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.Y.Gayatri",
+   "max_hours": 16
+  },
+  {
+   "name": "Mrs.K.satyasri",
+   "max_hours": 16
+  },
+  {
+   "name": "Dr.R Neelima",
+   "max_hours": 16
+  }
+ ],
+ "subjects": [
+  {
+   "code": "DL",
+   "name": "Deep Learning",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "OB",
+   "name": "Organizational Behaviour",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "DT&PI",
+   "name": "DT&PI",
+   "hours_per_week": 3,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "PROJECT WORK",
+   "name": "PROJECT WORK",
+   "hours_per_week": 2,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "COUNSELLING",
+   "name": "COUNSELLING",
+   "hours_per_week": 1,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "HCI",
+   "name": "Human Computer Interaction",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "SPM",
+   "name": "Software Project Management",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "IOT",
+   "name": "Internet of Things",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "CSF",
+   "name": "Cyber Security and Forensic",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "NLP",
+   "name": "Natural Language Processing",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "BDA",
+   "name": "Big Data Analytics",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "GPS",
+   "name": "GPS",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  },
+  {
+   "code": "Industry 4.0",
+   "name": "Industry 4.0",
+   "hours_per_week": 4,
+   "subject_type": "theory",
+   "block_hours": null
+  }
+ ],
+ "sections": [
+  {
+   "name": "CSE-01",
+   "year": 4,
+   "strength": 60,
+   "class_teacher": "Mrs.V.Gowtami Annapurna",
+   "classroom": "201"
+  },
+  {
+   "name": "CSE-02",
+   "year": 4,
+   "strength": 60,
+   "class_teacher": "Dr.G.SankaraRao",
+   "classroom": "202"
+  },
+  {
+   "name": "CSE-03",
+   "year": 4,
+   "strength": 60,
+   "class_teacher": "Mrs.K.Suneetha",
+   "classroom": "203"
+  },
+  {
+   "name": "CSE-04",
+   "year": 4,
+   "strength": 65,
+   "class_teacher": "Mrs.V S Swathi Priya",
+   "classroom": "214"
+  }
+ ],
+ "assignments": [
+  {
+   "section": "CSE-01",
+   "subject": "DL",
+   "faculty": "Mrs.V.Gowtami Annapurna"
+  },
+  {
+   "section": "CSE-01",
+   "subject": "OB",
+   "faculty": "Mrs.K.satyasri"
+  },
+  {
+   "section": "CSE-01",
+   "subject": "DT&PI",
+   "faculty": "Mrs.K.Suneetha"
+  },
+  {
+   "section": "CSE-01",
+   "subject": "PROJECT WORK",
+   "faculty": null
+  },
+  {
+   "section": "CSE-01",
+   "subject": "COUNSELLING",
+   "faculty": null
+  },
+  {
+   "section": "CSE-02",
+   "subject": "DL",
+   "faculty": "Mrs.V.Gowtami Annapurna"
+  },
+  {
+   "section": "CSE-02",
+   "subject": "OB",
+   "faculty": "Mrs.K.satyasri"
+  },
+  {
+   "section": "CSE-02",
+   "subject": "DT&PI",
+   "faculty": "Dr.G.SankaraRao"
+  },
+  {
+   "section": "CSE-02",
+   "subject": "PROJECT WORK",
+   "faculty": null
+  },
+  {
+   "section": "CSE-02",
+   "subject": "COUNSELLING",
+   "faculty": null
+  },
+  {
+   "section": "CSE-03",
+   "subject": "DL",
+   "faculty": "Mrs.Y.Gayatri"
+  },
+  {
+   "section": "CSE-03",
+   "subject": "OB",
+   "faculty": "Mrs.K.satyasri"
+  },
+  {
+   "section": "CSE-03",
+   "subject": "DT&PI",
+   "faculty": "Mrs.K.Suneetha"
+  },
+  {
+   "section": "CSE-03",
+   "subject": "PROJECT WORK",
+   "faculty": null
+  },
+  {
+   "section": "CSE-03",
+   "subject": "COUNSELLING",
+   "faculty": null
+  },
+  {
+   "section": "CSE-04",
+   "subject": "DL",
+   "faculty": "Mrs.Y.Gayatri"
+  },
+  {
+   "section": "CSE-04",
+   "subject": "OB",
+   "faculty": "Dr.R Neelima"
+  },
+  {
+   "section": "CSE-04",
+   "subject": "DT&PI",
+   "faculty": "Mrs.R.Archana"
+  },
+  {
+   "section": "CSE-04",
+   "subject": "PROJECT WORK",
+   "faculty": null
+  },
+  {
+   "section": "CSE-04",
+   "subject": "COUNSELLING",
+   "faculty": null
+  }
+ ],
+ "electives": [
+  {
+   "name": "Open Elective-1",
+   "hours_per_week": 4,
+   "sections": [
+    "CSE-01",
+    "CSE-02",
+    "CSE-03",
+    "CSE-04"
+   ],
+   "options": [
+    {
+     "subject": "HCI",
+     "faculty": "Dr.N.Sharmili",
+     "sections": [
+      "CSE-01",
+      "CSE-02",
+      "CSE-03",
+      "CSE-04"
+     ]
+    },
+    {
+     "subject": "SPM",
+     "faculty": "Mrs.D.Sarvani",
+     "sections": [
+      "CSE-01",
+      "CSE-02"
+     ]
+    },
+    {
+     "subject": "SPM",
+     "faculty": "Mrs.D.Indu",
+     "sections": [
+      "CSE-03",
+      "CSE-04"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Open Elective-2",
+   "hours_per_week": 4,
+   "sections": [
+    "CSE-01",
+    "CSE-02",
+    "CSE-03",
+    "CSE-04"
+   ],
+   "options": [
+    {
+     "subject": "IOT",
+     "faculty": "Mrs.P.Abhilasha",
+     "sections": [
+      "CSE-01",
+      "CSE-02",
+      "CSE-03",
+      "CSE-04"
+     ]
+    },
+    {
+     "subject": "CSF",
+     "faculty": "Mrs.Y A V lakshmi Prasanna",
+     "sections": [
+      "CSE-01",
+      "CSE-02"
+     ]
+    },
+    {
+     "subject": "CSF",
+     "faculty": "Mrs.V S Swathi Priya",
+     "sections": [
+      "CSE-03",
+      "CSE-04"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Open Elective-3",
+   "hours_per_week": 4,
+   "sections": [
+    "CSE-01",
+    "CSE-02",
+    "CSE-03",
+    "CSE-04"
+   ],
+   "options": [
+    {
+     "subject": "NLP",
+     "faculty": "Mrs.Y.Sowmya",
+     "sections": [
+      "CSE-01",
+      "CSE-02"
+     ]
+    },
+    {
+     "subject": "NLP",
+     "faculty": "Mrs.K V S Mounica",
+     "sections": [
+      "CSE-03",
+      "CSE-04"
+     ]
+    },
+    {
+     "subject": "BDA",
+     "faculty": "Dr. B L V VinayKumar",
+     "sections": [
+      "CSE-01",
+      "CSE-02",
+      "CSE-03",
+      "CSE-04"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Open Elective-4",
+   "hours_per_week": 4,
+   "sections": [
+    "CSE-01",
+    "CSE-02",
+    "CSE-03",
+    "CSE-04"
+   ],
+   "options": [
+    {
+     "subject": "GPS",
+     "faculty": "Dr.L.Ganesh",
+     "sections": [
+      "CSE-01",
+      "CSE-02",
+      "CSE-03",
+      "CSE-04"
+     ]
+    },
+    {
+     "subject": "Industry 4.0",
+     "faculty": "Mr.A.SrinivasaRao",
+     "sections": [
+      "CSE-01",
+      "CSE-02"
+     ]
+    },
+    {
+     "subject": "Industry 4.0",
+     "faculty": "Mrs.K.Lakshmi",
+     "sections": [
+      "CSE-03",
+      "CSE-04"
+     ]
+    }
+   ]
+  }
+ ]
+}
